@@ -174,3 +174,6 @@ a[href]:hover{filter:brightness(1.12)}
 .mq-in{animation-duration:70s !important}
 a[href]{transition:none !important}
 a[href]:hover,.h-btn:hover{filter:none !important;transform:none !important}
+
+.h-rf-pc{display:inline-block}.h-rf-sp{display:none !important}
+@media (max-width:760px){.h-rf-sp{display:inline-block !important}.h-rf-pc{display:none !important}}
